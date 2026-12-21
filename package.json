@@ -105,7 +105,7 @@
     "commander": "^12.1.0",
     "dotenv": "^16.4.5",
     "jsdom": "^30.0.1",
-    "mammoth": "^1.8.0",
+    "mammoth": "^1.12.3",
     "microsoft-cognitiveservices-speech-sdk": "^1.51.0",
     "node-id3": "^0.2.6",
     "openai": "^7.4.0",
